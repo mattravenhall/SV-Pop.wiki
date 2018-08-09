@@ -1,6 +1,30 @@
 # Helpful Snippets
 This is a collection of code snippets to help prep your files for SVPop.
 
+### Convert bcf to vcf.gz files
+```bash
+bcftools='/usr/bin/env bcftools'
+
+samples=($(ls *bcf))
+
+for sample in ${x[@]}; do ID=$(echo ${sample} | cut -d'.' -f1); echo ${ID}; done
+
+
+for sample in ${samples[@]}; do
+	# Remove file extension
+	ID=$(echo ${sample} | cut -d'.' -f1)
+
+	# Convert to vcf file
+	${bcftools} view ${ID}.bcf > ${ID}.vcf
+done
+
+samples=($(ls *vcf))
+
+for sample in ${samples[@]}; do
+	gzip $sample
+done
+```
+
 ### Split DELLY output to separate models
 ```bash
 samples=($(ls *vcf.gz))
