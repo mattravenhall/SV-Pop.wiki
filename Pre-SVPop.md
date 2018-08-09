@@ -7,9 +7,6 @@ bcftools='/usr/bin/env bcftools'
 
 samples=($(ls *bcf))
 
-for sample in ${x[@]}; do ID=$(echo ${sample} | cut -d'.' -f1); echo ${ID}; done
-
-
 for sample in ${samples[@]}; do
 	# Remove file extension
 	ID=$(echo ${sample} | cut -d'.' -f1)
