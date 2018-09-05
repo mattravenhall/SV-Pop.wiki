@@ -1,7 +1,7 @@
 ## Required Arguments
 
 `--inFile, -F` File containing a list of vcf files from DELLY.
-One file per-line containing the full or relative path.
+One file per-line containing the full path.
 
 `--model, -M` Variant model. (DUP,DEL,INS,INV)
 
