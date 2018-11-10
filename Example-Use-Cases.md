@@ -13,7 +13,7 @@ Produce summary statistics for a variant file.
 
 `SVPop --variantFile='FilePrefix' --subPops=pops.txt`
 
-## Find feature-relevant variants
+## Find Feature-Relevant Variants
 Isolate variants that overlap a specific feature.
 
 `SVPop --variantFile=file.csv --feature=<gene_name>`
