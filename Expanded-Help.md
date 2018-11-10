@@ -1,5 +1,6 @@
-## Required Arguments
 This is a full list of arguments, but may be out of date. For the most recent version, run `SVPop -h`.
+
+## Required Arguments
 
 `--inFile, -F` File containing a list of vcf files from DELLY.
 One file per-line containing the full path.
