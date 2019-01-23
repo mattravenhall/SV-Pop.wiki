@@ -56,10 +56,6 @@ Chromosome | Start Position | End Position
 
 `--doFst` Whether to calculate Fst values for sub-populations. (default:True)
 
-`--calcScore` Whether to include SVPop per-variant scoring. (default:True)
-
-<Not finished>
-
 ## Numerical Variables
 `--windowSize` Window size. (default:1000)
 
@@ -93,8 +89,6 @@ Chromosome | Start Position | End Position
 `--minimumSR` Minimum supporting split reads per-sample per-variant. (default:0)
 
 `--minimumMAPQ` Minimum median mapping quality per-sample per-variant. (default:0)
-
-`--filterScore` Minimum required score, under which to filter variants. (default:False)
 
 ## Verification by Concordance
 `--filterConcordance` Whether to filter variants by concordance. (default:False)
