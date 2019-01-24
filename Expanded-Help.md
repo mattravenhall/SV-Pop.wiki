@@ -64,7 +64,6 @@ CHR02 | 320 | 340
 
 `--doFst` Whether to calculate Fst values for sub-populations. (default: True)
 
-## Numerical Variables
 `--windowSize` Window size. (default: 1000)
 
 `--windowStep` Window step. (default: 500)
