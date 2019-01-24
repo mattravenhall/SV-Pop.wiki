@@ -1,3 +1,5 @@
-Welcome to the SV-Pop wiki!
+# SV-Pop Documentation
 
-Example use cases can be found [here](https://github.com/mattravenhall/SV-Pop/wiki/Example-Use-Cases).
+Key Sections:
+* [Expanded Help](https://github.com/mattravenhall/SV-Pop/wiki/Expanded-Help)
+* [Example use cases](https://github.com/mattravenhall/SV-Pop/wiki/Example-Use-Cases)
