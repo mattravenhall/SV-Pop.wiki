@@ -3,4 +3,4 @@
 Key Sections:
 * [Expanded Help](https://github.com/mattravenhall/SV-Pop/wiki/Expanded-Help)
 * [Example use cases](https://github.com/mattravenhall/SV-Pop/wiki/Example-Use-Cases)
-* [Useful Code](https://github.com/mattravenhall/SV-Pop/wiki/Pre-Analysis-Set-up-Functions)
+* [Useful Code Snippets](https://github.com/mattravenhall/SV-Pop/wiki/Pre-Analysis-Set-up-Functions)
