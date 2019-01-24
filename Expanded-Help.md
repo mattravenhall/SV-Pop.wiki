@@ -104,11 +104,11 @@ CHR02 | 320 | 340
 `--dirConcordance` Path to directory containing secondary variant files, each named <SampleID>.cnvs
 . (default: ./)
 
-Chromosome | Start | End | Length | Type | Source
+Chromosome | Start | End | Type | Length (optional) | Source (optional)
 --- | --- | --- | --- | --- | ---
-CHR_01 | 201 | 432 | 231 | DEL | SV-Finder
-CHR_01 | 620 | 820 | 200 | DUP | FauxDUP
-CHR_02 | 8671 | 8720 | 49 | DEL | SV-Finder
+CHR_01 | 201 | 432 | DEL | 231 | SV-Finder
+CHR_01 | 620 | 820 | DUP | 200 | FauxDUP
+CHR_02 | 8671 | 8720 | DEL | 49 | SV-Finder
 
 `--overlapConcordance` Proportion of overlap required for verification. (default: 0.8)
 
