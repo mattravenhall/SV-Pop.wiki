@@ -8,7 +8,7 @@ Welcome to the SV-Pop repo wiki. Information regarding the running of SV-Pop can
 ## Support/Test Functions:
 * [Example Use Cases](https://github.com/mattravenhall/SV-Pop/wiki/Example-Use-Cases)
 * [Setup Support Scripts](https://github.com/mattravenhall/SV-Pop/wiki/Setup-Support-Scripts)
-* [Running the Test Set](https://github.com/mattravenhall/SV-Pop/wiki/Using-The-Test-Set)
+* [Running the Test Set](https://github.com/mattravenhall/SV-Pop/wiki/Using-The-Test-Sets)
 
 ## Reporting Bugs:
 Please report any found bugs as issues on this repo, thanks!
