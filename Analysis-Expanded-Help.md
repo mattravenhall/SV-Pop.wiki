@@ -6,7 +6,7 @@ This is a full list of arguments, but some details (for example default values) 
 Each vcf file (one sample and one SV model per vcf) should be version 4.2, and feature the following details, examples are available in the test set. Default DELLY output should conform to this, but other outputs may require conversion. Secondary SV files do not need to be vcf files of this sort (see `dirConcordance`). Lines beginning with a double hash (##) will be considered as comments. 
 * `QUAL`: should feature either LowQual or PASS.
 * `INFO`: must begin with `IMPRECISE/PRECISE` and include `END` (indicating the end bp), `SVTYPE` (as either DEL, DUP, INS, or INV), `PE`, `SR`, `MAPQ` (number of supporting paired end reads, number of supporting split reads, average mapping quality, required if moreQuality is True), `INSLEN` (length of insertion, required if the SV model is INS).
-* `FORMAT`: must include `GT` (genotype, required if pullPhasing is True), and `DR` (high-quality reference pairs), `DV` (high-quality variant pairs), `RR` (reference-supporting reads), and `RV` (variant-supporting reads) (all required if includeReads is True.
+* `FORMAT`: must include `GT` (genotype, required if pullPhasing is True. If 'GT' is absent, all calls will have 1.0 PercMissing), and `DR` (high-quality reference pairs), `DV` (high-quality variant pairs), `RR` (reference-supporting reads), and `RV` (variant-supporting reads) (all required if includeReads is True).
 
 `--model, -M` Variant model. (DUP, DEL, INS, INV)
 
