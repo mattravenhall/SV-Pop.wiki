@@ -12,3 +12,6 @@ Welcome to the SV-Pop repo wiki. Information regarding the running of SV-Pop can
 
 ## Reporting Bugs:
 Please report any found bugs as issues on this repo, thanks!
+
+## Citing SV-Pop:
+If you use SV-Pop in your work, please cite us as: Matt Ravenhall, Susana Campino and Taane G. Clark. *BMC Bioinformatics* 2019 **20**:136. https://doi.org/10.1186/s12859-019-2718-4
