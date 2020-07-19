@@ -16,7 +16,7 @@ Perform analysis for a selection of samples, note that annotation and sub-popula
 # Prep window files for visualisation
 ../SVPop --PREPROCESS --variantFile=Merged
 
-# Move output files to Visualisation/Files
+# Move output files to Visualisation/Files. (Must include a tsv annotation.txt file)
 Rscript easyRun.r
 ```
 
