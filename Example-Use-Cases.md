@@ -13,7 +13,7 @@ Perform analysis for a selection of samples, note that annotation and sub-popula
 ../SVPop -F=sampleFiles.txt -M=INS -R=annotation.gff -P=subpops.txt
 ../SVPop -F=sampleFiles.txt -M=INV -R=annotation.gff -P=subpops.txt
 
-# Prep window files for visualisation
+# Prep for visualisation
 ../SVPop --PREPROCESS --variantFile=Merged
 
 # Move output files to Visualisation/Files. (Must include a tsv annotation.txt file)
