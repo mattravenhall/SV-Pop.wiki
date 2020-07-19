@@ -7,7 +7,7 @@ Combine and filter variants from multiple populations, whilst also removing refe
 Perform analysis for a selection of samples, note that annotation and sub-population statistics are required for visualisation.
 
 ```bash
-# Create variant files for each model (-R and -P are required)
+# Create variant & window files for each model (-R and -P are required)
 ../SVPop -F=sampleFiles.txt -M=DEL -R=annotation.gff -P=subpops.txt
 ../SVPop -F=sampleFiles.txt -M=DUP -R=annotation.gff -P=subpops.txt
 ../SVPop -F=sampleFiles.txt -M=INS -R=annotation.gff -P=subpops.txt
