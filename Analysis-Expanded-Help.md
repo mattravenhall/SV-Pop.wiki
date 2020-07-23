@@ -13,7 +13,7 @@ Each vcf file (one sample and one SV model per vcf) should be version 4.2, and f
 `--refFile, -R` Annotation reference file. (gtf, gff, csv, tsv)		(if doAnnotation is True)
 
 ## Additional Arguments
-`--subPops, -P` Tab-separated file with 'Samples' and columns for each relevant sub-population. (required for post-analysis visualisation)
+`--subPops, -P` Tab-separated file with 'Samples' (file names without extensions) and columns for each relevant sub-population. (required for post-analysis visualisation)
 
 Example:
 
